@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi,%20I'm%20Sindhu&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Full%20Stack%20Developer%20%7C%20Django%20%7C%20FastAPI%20%7C%20ML%20%26%20GenAI&descAlignY=60&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hello%20I%20am%20Sindhu&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Python%20Full%20Stack%20Developer&descAlignY=60&descSize=18" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=2C9CFF&center=true&vCenter=true&width=700&lines=Building+secure+REST+APIs+with+Django+%26+FastAPI;Exploring+Machine+Learning%2C+LLMs+%26+RAG;Turning+ideas+into+scalable+web+apps;Open+to+new+opportunities" alt="Typing SVG" />
