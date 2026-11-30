@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%2C%20I'm%20Sindhu%20%F0%9F%91%8B&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Python%20Full%20Stack%20Developer%20%7C%20Django%20%7C%20FastAPI%20%7C%20ML%20%26%20GenAI&descAlignY=60&descSize=16" width="100%" />
@@ -138,7 +137,7 @@ I'm open to **Python / Django / FastAPI / Full Stack** roles and collaborations 
 
 <div align="center">
 
-📧 **sindhumarka5@gmail.com** &nbsp;|&nbsp; 📱 **+91 93903 17548** &nbsp;|&nbsp; 📍 **Hyderabad, India**
+📧 **sindhumarka5@gmail.com** &nbsp;|&nbsp; 📍 **Hyderabad, India**
 
 <br/>
 
